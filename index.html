@@ -13,7 +13,12 @@
   <meta property="og:description" content="Gentle private dentistry and facial aesthetics. Nervous patients welcome. Book a consultation.">
   <meta property="og:url" content="https://template-dental-clinic-three.vercel.app/">
   <meta property="og:locale" content="en_GB">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://template-dental-clinic-three.vercel.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Clifton Park Dental &amp; Aesthetics — Gentle dentistry, beautifully done.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://template-dental-clinic-three.vercel.app/og-image.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -120,29 +125,10 @@
           </div>
           <ul class="reassurances" id="hero-reassurances"></ul>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <svg viewBox="0 0 420 480" role="img">
-            <defs>
-              <linearGradient id="arch" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#1F4543"/>
-                <stop offset="1" stop-color="#163332"/>
-              </linearGradient>
-              <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#D9BC8E"/>
-                <stop offset="1" stop-color="#C29D67"/>
-              </linearGradient>
-            </defs>
-            <path d="M40 470V210a170 170 0 0 1 340 0v260z" fill="url(#arch)"/>
-            <path d="M70 470V215a140 140 0 0 1 280 0v255" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".8"/>
-            <circle cx="210" cy="150" r="62" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity=".7"/>
-            <path d="M178 128c0-14 12-22 32-22s32 8 32 22c0 10-4 16-6 26-3 16-4 44-12 44-6 0-6-18-14-18s-8 18-14 18c-8 0-9-28-12-44-2-10-6-16-6-26z" fill="#FAF9F6"/>
-            <path d="M118 300c30-40 70-40 92 0 22-40 62-40 92 0" fill="none" stroke="#FAF9F6" stroke-width="1.5" opacity=".35"/>
-            <path d="M110 340h200M110 370h200M110 400h200" stroke="#FAF9F6" stroke-width="1" opacity=".18"/>
-            <circle cx="330" cy="90" r="6" fill="url(#gold)"/>
-            <circle cx="84" cy="120" r="3" fill="url(#gold)"/>
-            <path d="M340 250c8-14 22-14 26 0-4 14-18 14-26 0z" fill="url(#gold)" opacity=".85"/>
-            <path d="M60 330c8-14 22-14 26 0-4 14-18 14-26 0z" fill="url(#gold)" opacity=".6"/>
-          </svg>
+        <div class="hero-art">
+          <div class="hero-photo">
+            <img id="hero-image" src="assets/images/hero-consultation.jpg" alt="A dentist chatting with a relaxed, smiling patient in a bright modern dental surgery" width="1400" height="1050" fetchpriority="high" decoding="async">
+          </div>
           <div class="hero-card">
             <span class="hero-card-icon">
               <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-8.6C.8 8.9 3 5 6.6 5c2 0 3.4 1 4.4 2.4C12 6 13.4 5 15.4 5 19 5 21.2 8.9 19.3 12.4 17 16.6 12 21 12 21z"/></svg>
@@ -159,6 +145,19 @@
     <!-- TRUST BAR -->
     <section class="trust" id="trust" data-section="trustBar" aria-label="Accreditations and trust">
       <div class="container trust-grid" id="trust-grid"></div>
+    </section>
+
+    <!-- CLINIC GALLERY -->
+    <section class="section gallery" id="gallery" data-section="gallery">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-gallery="eyebrow">Inside the clinic</p>
+          <h2 data-gallery="title">A calm, welcoming space</h2>
+          <p class="lead" data-gallery="intro"></p>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+        <p class="fine-print center" id="gallery-note"></p>
+      </div>
     </section>
 
     <!-- NERVOUS PATIENTS -->
@@ -214,6 +213,7 @@
         </div>
 
         <form class="wizard" id="wizard" novalidate>
+          <div class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_hp" id="wiz-hp" tabindex="-1" autocomplete="off"></label></div>
           <div class="wizard-progress" aria-hidden="true"><span id="wizard-bar"></span></div>
           <p class="wizard-count" id="wizard-count">Step 1 of 5</p>
 

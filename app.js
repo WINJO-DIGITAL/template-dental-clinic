@@ -91,6 +91,22 @@
     return '<div class="trust-item"><span class="trust-icon">' + icon(t.icon) + '</span><div><strong>' + esc(t.title) + "</strong><span>" + esc(t.text) + "</span></div></div>";
   }).join("");
 
+  /* ---------- Photography ---------- */
+  var imgs = C.images || {};
+  var heroImg = $("#hero-image");
+  if (heroImg && imgs.hero && imgs.hero.src) {
+    heroImg.src = imgs.hero.src;
+    if (imgs.hero.alt) heroImg.alt = imgs.hero.alt;
+  }
+  var gal = C.gallery || {};
+  ["eyebrow", "title", "intro"].forEach(function (k) { setText('[data-gallery="' + k + '"]', gal[k]); });
+  setText("#gallery-note", gal.note);
+  var gg = $("#gallery-grid");
+  if (gg) gg.innerHTML = ((imgs.gallery) || []).map(function (g) {
+    return '<figure class="gallery-item"><img src="' + esc(g.src) + '" alt="' + esc(g.alt || "") + '" loading="lazy" decoding="async">' +
+      (g.caption ? "<figcaption>" + esc(g.caption) + "</figcaption>" : "") + "</figure>";
+  }).join("");
+
   /* ---------- Nervous patients ---------- */
   var np = C.nervousPatients || {};
   ["eyebrow", "title", "text"].forEach(function (k) { setText('[data-nervous="' + k + '"]', np[k]); });
@@ -348,20 +364,55 @@
       if (phone.value.replace(/\D/g, "").length < 10) { phone.setAttribute("aria-invalid", "true"); showError("Please enter a valid phone number."); phone.focus(); return; }
       renderSummary();
       var txt = summaryText();
-      /*
-       * TEMPLATE NOTE: this preview does not send anything anywhere.
-       * To go live, POST the details to your form endpoint here, e.g.
-       * fetch("/api/enquiry", { method: "POST", body: JSON.stringify({...}) })
-       */
+      var payload = {
+        treatment: treatmentLabel(state.treatment) || "Not specified",
+        patientType: state.patient || "Not specified",
+        nervous: !!state.nervous,
+        preferredTime: state.time || "Any time",
+        name: name.value.trim(),
+        phone: phone.value.trim(),
+        email: $("#wiz-email").value.trim(),
+        notes: $("#wiz-notes").value.trim(),
+        whatsappOk: !!( $("#wiz-wa") && $("#wiz-wa").checked ),
+        _hp: $("#wiz-hp") ? $("#wiz-hp").value : "",
+        clinic: brand.name || "",
+        page: location.href
+      };
       $("#success-summary").textContent = txt;
       var sw = $("#success-whatsapp");
       if (sw) sw.href = waLink(txt);
-      steps.forEach(function (s) { s.hidden = true; });
-      navBox.hidden = true;
-      $(".wizard-progress", wiz).hidden = true;
-      $("#wizard-count").hidden = true;
-      success.hidden = false;
-      success.focus({ preventScroll: true });
+
+      function finish(mode) {
+        var demo = mode === "demo";
+        setText('[data-booking="successTitle"]', demo ? (booking.demoSuccessTitle || booking.successTitle) : booking.successTitle);
+        setText('[data-booking="successText"]', demo ? (booking.demoSuccessText || booking.successText) : booking.successText);
+        steps.forEach(function (s) { s.hidden = true; });
+        navBox.hidden = true;
+        $(".wizard-progress", wiz).hidden = true;
+        $("#wizard-count").hidden = true;
+        success.hidden = false;
+        success.focus({ preventScroll: true });
+      }
+
+      submit.disabled = true;
+      var originalLabel = submit.textContent;
+      submit.textContent = "Sending…";
+      fetch(booking.endpoint || "/api/enquiry", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(payload)
+      }).then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (data) { return { ok: r.ok, data: data }; });
+      }).then(function (res) {
+        if (res.ok && res.data && res.data.ok) { finish(res.data.mode || "live"); return; }
+        showError((res.data && res.data.error) || booking.errorText || "Sorry, we couldn't send your request. Please call us instead.");
+      }).catch(function () {
+        // Network failure or opened as a local file: offer phone / WhatsApp rather than losing the enquiry.
+        showError(booking.errorText || "Sorry, we couldn't send your request. Please call us instead.");
+      }).then(function () {
+        submit.disabled = false;
+        submit.textContent = originalLabel;
+      });
     });
 
     $("#wizard-reset").addEventListener("click", function () {

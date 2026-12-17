@@ -72,8 +72,25 @@ window.SITE_CONFIG = {
     areas: true,
     faq: true,
     contact: true,
+    gallery: true,
     stickyMobileBar: true,
     whatsapp: true
+  },
+
+  /* ---------- Photography (local files in assets/images/) ---------- */
+  images: {
+    hero: { src: "assets/images/hero-consultation.jpg", alt: "A dentist chatting with a relaxed, smiling patient in a bright modern dental surgery" },
+    gallery: [
+      { src: "assets/images/clinic-interior.jpg", alt: "Bright, modern dental surgery with a comfortable treatment chair", caption: "Modern, spotless surgeries" },
+      { src: "assets/images/waiting-room.jpg", alt: "Calm clinic waiting room with designer chairs and natural light", caption: "A relaxing welcome" },
+      { src: "assets/images/confident-smile.jpg", alt: "A smiling woman with a bright, confident smile", caption: "Smiles you'll love to show off" }
+    ]
+  },
+  gallery: {
+    eyebrow: "Inside the clinic",
+    title: "A calm, welcoming space",
+    intro: "Designed to help you feel at ease from the moment you walk in.",
+    note: "Example stock photography (Unsplash licence) for this template. Replace with the clinic's own photos."
   },
 
   /* ---------- Hero ---------- */
@@ -197,8 +214,12 @@ window.SITE_CONFIG = {
     nervousLabel: "I'm a nervous patient — please plan extra time and a gentle approach.",
     emergencyOption: "Emergency — I'm in pain",
     submitLabel: "Send Consultation Request",
-    successTitle: "Thank you — your request is ready",
-    successText: "This is a template preview, so nothing has been sent. On a live clinic site this request would go straight to the reception team.",
+    endpoint: "/api/enquiry",
+    successTitle: "Thank you — we've received your request",
+    successText: "A member of our team will be in touch shortly to confirm your appointment. If it's urgent, please call us.",
+    demoSuccessTitle: "Thank you — your request is ready",
+    demoSuccessText: "This is a template preview, so your request was not emailed to anyone. Once the clinic adds its email settings, requests arrive straight in the reception inbox.",
+    errorText: "Sorry, we couldn't send your request just now. Please call us or send it via WhatsApp instead.",
     privacyNote: "We'll only use your details to contact you about your appointment."
   },
 

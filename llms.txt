@@ -16,12 +16,12 @@
 - Facial aesthetics: anti-wrinkle injections, dermal fillers, skin boosters and peels
 
 ## Key pages / sections
-- Home: https://template-dental-clinic.vercel.app/
-- Treatments: https://template-dental-clinic.vercel.app/#treatments
-- Book a consultation: https://template-dental-clinic.vercel.app/#book
-- Fee guide: https://template-dental-clinic.vercel.app/#fees
-- FAQ: https://template-dental-clinic.vercel.app/#faq
-- Contact: https://template-dental-clinic.vercel.app/#contact
+- Home: https://template-dental-clinic-three.vercel.app/
+- Treatments: https://template-dental-clinic-three.vercel.app/#treatments
+- Book a consultation: https://template-dental-clinic-three.vercel.app/#book
+- Fee guide: https://template-dental-clinic-three.vercel.app/#fees
+- FAQ: https://template-dental-clinic-three.vercel.app/#faq
+- Contact: https://template-dental-clinic-three.vercel.app/#contact
 
 ## Areas served (example)
 Lytham, St Annes, Ansdell, Fairhaven, Blackpool, Staining, Warton, Freckleton, Kirkham, Wrea Green, Wesham, Preston, Poulton-le-Fylde

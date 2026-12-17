@@ -2,7 +2,7 @@
 
 A calm, luxury-clinical website template for UK private dental and aesthetics clinics, built by **WINJO Digital**.
 
-- **Live preview:** https://template-dental-clinic.vercel.app
+- **Live preview:** https://template-dental-clinic-three.vercel.app
 - **Stack:** static HTML5, modern CSS, vanilla JavaScript. No build step, no dependencies.
 - **Demo brand:** *Clifton Park Dental & Aesthetics* (Lytham St Annes). Everything is example data: phone `01253 496008` and WhatsApp `07700 900108` are Ofcom drama/demo numbers.
 

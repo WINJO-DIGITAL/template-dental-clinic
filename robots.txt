@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://template-dental-clinic.vercel.app/sitemap.xml
+Sitemap: https://template-dental-clinic-three.vercel.app/sitemap.xml

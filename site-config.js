@@ -21,7 +21,7 @@ window.SITE_CONFIG = {
     logoUrl: "",                     // e.g. "assets/logo.svg" — leave empty to use the initials mark
     town: "Lytham St Annes",
     region: "Lancashire",
-    siteUrl: "https://template-dental-clinic.vercel.app"
+    siteUrl: "https://template-dental-clinic-three.vercel.app"
   },
 
   /* ---------- Theme (applied as CSS variables) ---------- */

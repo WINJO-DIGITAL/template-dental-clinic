@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Clifton Park Dental &amp; Aesthetics | Private Dentist in Lytham St Annes</title>
+  <meta name="description" content="Calm, gentle private dentistry and facial aesthetics in Lytham St Annes. Nervous patients welcome, clear fees, same-day emergency appointments. Book a consultation.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#163332">
+  <link rel="canonical" href="https://template-dental-clinic.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Clifton Park Dental &amp; Aesthetics | Private Dentist in Lytham St Annes">
+  <meta property="og:description" content="Gentle private dentistry and facial aesthetics. Nervous patients welcome. Book a consultation.">
+  <meta property="og:url" content="https://template-dental-clinic.vercel.app/">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured data: Dentist + FAQPage (keep in sync with site-config.js when rebranding) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "@id": "https://template-dental-clinic.vercel.app/#clinic",
+    "name": "Clifton Park Dental & Aesthetics",
+    "description": "Example private dental and facial aesthetics clinic in Lytham St Annes, Lancashire. Template preview by WINJO Digital.",
+    "url": "https://template-dental-clinic.vercel.app/",
+    "telephone": "+44 1253 496008",
+    "priceRange": "££",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1 Example Mews, Clifton Drive North",
+      "addressLocality": "Lytham St Annes",
+      "addressRegion": "Lancashire",
+      "postalCode": "FY8 0XX",
+      "addressCountry": "GB"
+    },
+    "areaServed": ["Lytham St Annes", "Blackpool", "Kirkham", "Preston", "Fylde Coast", "Lancashire"],
+    "medicalSpecialty": "Dentistry",
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "08:30", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:30", "closes": "17:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "13:00" }
+    ],
+    "availableService": [
+      { "@type": "MedicalProcedure", "name": "Teeth Whitening" },
+      { "@type": "MedicalProcedure", "name": "Composite Bonding" },
+      { "@type": "MedicalProcedure", "name": "Dental Implants" },
+      { "@type": "MedicalProcedure", "name": "Emergency Dental Appointment" },
+      { "@type": "MedicalProcedure", "name": "Facial Aesthetics" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "I'm nervous about visiting the dentist. Can you help?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Nervous patients are very welcome. Let us know when you book and we'll plan extra time, explain each step before we start, and agree a stop signal so you always feel in control." } },
+      { "@type": "Question", "name": "How quickly can I get an emergency appointment?", "acceptedAnswer": { "@type": "Answer", "text": "We hold back same-day appointments every weekday for patients in pain. Call us as early as possible and we'll do our best to see you that day." } },
+      { "@type": "Question", "name": "How much does a consultation cost?", "acceptedAnswer": { "@type": "Answer", "text": "Consultation fees are listed in our fee guide. You'll always receive a written treatment plan with exact costs before any treatment begins." } },
+      { "@type": "Question", "name": "Do you offer finance?", "acceptedAnswer": { "@type": "Answer", "text": "Many private clinics offer finance options for larger treatments such as implants or aligners. Ask our treatment coordinator what's available. Finance is subject to status." } },
+      { "@type": "Question", "name": "Are facial aesthetic treatments safe?", "acceptedAnswer": { "@type": "Answer", "text": "Aesthetic treatments at a dental clinic are carried out by qualified, registered clinicians after a face-to-face consultation, where suitability, risks and aftercare are discussed." } },
+      { "@type": "Question", "name": "Which areas do you cover?", "acceptedAnswer": { "@type": "Answer", "text": "We're based in Lytham St Annes and welcome patients from across the Fylde Coast and Lancashire, including Blackpool, Kirkham, Preston and surrounding towns." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="preview-banner" id="preview-banner" role="note" hidden></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark" data-brand-mark>CP</span>
+        <span class="brand-text">
+          <span class="brand-name" data-brand-short>Clifton Park</span>
+          <span class="brand-tag" data-brand-tag>Dental &amp; Aesthetics</span>
+        </span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#treatments">Treatments</a>
+        <a href="#nervous">Nervous patients</a>
+        <a href="#team">Our team</a>
+        <a href="#fees">Fees</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" data-phone-link href="tel:01253496008">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>
+          <span data-phone-text>01253 496008</span>
+        </a>
+        <a class="btn btn-primary btn-sm" href="#book">Book a Consultation</a>
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="hero" data-section="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-hero="eyebrow">Private dentistry &amp; facial aesthetics in Lytham St Annes</p>
+          <h1><span data-hero="title">Gentle dentistry,</span> <em data-hero="titleAccent">beautifully done.</em></h1>
+          <p class="lead" data-hero="subtitle"></p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary btn-lg" href="#book" data-hero="primaryCta">Book a Consultation</a>
+            <a class="btn btn-outline btn-lg" href="#book" data-emergency data-hero="secondaryCta">Emergency Dental Appointment</a>
+          </div>
+          <ul class="reassurances" id="hero-reassurances"></ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 420 480" role="img">
+            <defs>
+              <linearGradient id="arch" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#1F4543"/>
+                <stop offset="1" stop-color="#163332"/>
+              </linearGradient>
+              <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#D9BC8E"/>
+                <stop offset="1" stop-color="#C29D67"/>
+              </linearGradient>
+            </defs>
+            <path d="M40 470V210a170 170 0 0 1 340 0v260z" fill="url(#arch)"/>
+            <path d="M70 470V215a140 140 0 0 1 280 0v255" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".8"/>
+            <circle cx="210" cy="150" r="62" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity=".7"/>
+            <path d="M178 128c0-14 12-22 32-22s32 8 32 22c0 10-4 16-6 26-3 16-4 44-12 44-6 0-6-18-14-18s-8 18-14 18c-8 0-9-28-12-44-2-10-6-16-6-26z" fill="#FAF9F6"/>
+            <path d="M118 300c30-40 70-40 92 0 22-40 62-40 92 0" fill="none" stroke="#FAF9F6" stroke-width="1.5" opacity=".35"/>
+            <path d="M110 340h200M110 370h200M110 400h200" stroke="#FAF9F6" stroke-width="1" opacity=".18"/>
+            <circle cx="330" cy="90" r="6" fill="url(#gold)"/>
+            <circle cx="84" cy="120" r="3" fill="url(#gold)"/>
+            <path d="M340 250c8-14 22-14 26 0-4 14-18 14-26 0z" fill="url(#gold)" opacity=".85"/>
+            <path d="M60 330c8-14 22-14 26 0-4 14-18 14-26 0z" fill="url(#gold)" opacity=".6"/>
+          </svg>
+          <div class="hero-card">
+            <span class="hero-card-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-8.6C.8 8.9 3 5 6.6 5c2 0 3.4 1 4.4 2.4C12 6 13.4 5 15.4 5 19 5 21.2 8.9 19.3 12.4 17 16.6 12 21 12 21z"/></svg>
+            </span>
+            <div><strong>Take your time</strong><span>We'll never rush you or pressure you.</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <dl class="hero-stats" id="hero-stats"></dl>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="trust" id="trust" data-section="trustBar" aria-label="Accreditations and trust">
+      <div class="container trust-grid" id="trust-grid"></div>
+    </section>
+
+    <!-- NERVOUS PATIENTS -->
+    <section class="section nervous" id="nervous" data-section="nervousPatients">
+      <div class="container split">
+        <div>
+          <p class="eyebrow" data-nervous="eyebrow"></p>
+          <h2 data-nervous="title"></h2>
+          <p class="lead" data-nervous="text"></p>
+          <a class="btn btn-primary" href="#book" data-nervous-cta>Book a gentle first visit</a>
+        </div>
+        <ul class="point-grid" id="nervous-points"></ul>
+      </div>
+    </section>
+
+    <!-- TREATMENT EXPLORER -->
+    <section class="section section-alt" id="treatments" data-section="treatments">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Treatment explorer</p>
+          <h2>Find the right treatment for you</h2>
+          <p class="lead">Browse by category to see how long each treatment takes, what it feels like, and guide prices.</p>
+        </div>
+        <div class="tabs" id="treatment-tabs" role="tablist" aria-label="Treatment categories"></div>
+        <div class="treatment-grid" id="treatment-grid" role="tabpanel" aria-live="polite"></div>
+        <p class="fine-print center">Durations and guide prices are examples for this template and vary by patient.</p>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how" data-section="howItWorks">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Your journey</p>
+          <h2>How your visit works</h2>
+        </div>
+        <ol class="steps" id="how-steps"></ol>
+      </div>
+    </section>
+
+    <!-- BOOKING WIZARD -->
+    <section class="section section-dark" id="book" data-section="bookingWizard">
+      <div class="container wizard-wrap">
+        <div class="wizard-intro">
+          <p class="eyebrow light" data-booking="eyebrow"></p>
+          <h2 data-booking="title"></h2>
+          <p class="lead" data-booking="intro"></p>
+          <ul class="wizard-contact">
+            <li><a data-phone-link href="tel:01253496008">Call <span data-phone-text>01253 496008</span></a></li>
+            <li data-feature="whatsapp"><a data-whatsapp-link href="https://wa.me/447700900108">WhatsApp <span data-whatsapp-text>07700 900108</span></a></li>
+          </ul>
+          <p class="fine-print light" data-emergency-note></p>
+        </div>
+
+        <form class="wizard" id="wizard" novalidate>
+          <div class="wizard-progress" aria-hidden="true"><span id="wizard-bar"></span></div>
+          <p class="wizard-count" id="wizard-count">Step 1 of 5</p>
+
+          <fieldset class="wizard-step" data-step="1">
+            <legend>What would you like help with?</legend>
+            <div class="choice-grid" id="wiz-treatments"></div>
+          </fieldset>
+
+          <fieldset class="wizard-step" data-step="2" hidden>
+            <legend>Are you a new or existing patient?</legend>
+            <div class="choice-grid two" id="wiz-patient"></div>
+          </fieldset>
+
+          <fieldset class="wizard-step" data-step="3" hidden>
+            <legend>Would you like nervous patient support?</legend>
+            <label class="toggle">
+              <input type="checkbox" id="wiz-nervous" name="nervous">
+              <span class="toggle-ui" aria-hidden="true"></span>
+              <span id="wiz-nervous-label"></span>
+            </label>
+            <p class="fine-print">Optional — you can continue either way.</p>
+          </fieldset>
+
+          <fieldset class="wizard-step" data-step="4" hidden>
+            <legend>When suits you best?</legend>
+            <div class="choice-grid two" id="wiz-times"></div>
+          </fieldset>
+
+          <fieldset class="wizard-step" data-step="5" hidden>
+            <legend>How can we reach you?</legend>
+            <div class="summary" id="wiz-summary" aria-live="polite"></div>
+            <div class="field-row">
+              <div class="field">
+                <label for="wiz-name">Full name</label>
+                <input id="wiz-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="wiz-phone">Phone number</label>
+                <input id="wiz-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="wiz-email">Email <span class="optional">(optional)</span></label>
+              <input id="wiz-email" name="email" type="email" autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="wiz-notes">Anything else we should know? <span class="optional">(optional)</span></label>
+              <textarea id="wiz-notes" name="notes" rows="3"></textarea>
+            </div>
+            <label class="check" data-feature="whatsapp">
+              <input type="checkbox" id="wiz-wa" name="whatsapp">
+              <span>I'm happy to be contacted on WhatsApp</span>
+            </label>
+            <p class="form-error" id="wiz-error" role="alert" hidden></p>
+            <p class="fine-print" data-booking="privacyNote"></p>
+          </fieldset>
+
+          <div class="wizard-success" id="wizard-success" hidden tabindex="-1">
+            <span class="success-icon" aria-hidden="true">✓</span>
+            <h3 data-booking="successTitle"></h3>
+            <p data-booking="successText"></p>
+            <pre class="success-summary" id="success-summary"></pre>
+            <div class="wizard-success-actions">
+              <a class="btn btn-whatsapp" id="success-whatsapp" data-feature="whatsapp" target="_blank" rel="noopener">Send via WhatsApp</a>
+              <button type="button" class="btn btn-outline" id="wizard-reset">Start again</button>
+            </div>
+          </div>
+
+          <div class="wizard-nav" id="wizard-nav">
+            <button type="button" class="btn btn-ghost" id="wiz-back" hidden>Back</button>
+            <button type="button" class="btn btn-primary" id="wiz-next">Continue</button>
+            <button type="submit" class="btn btn-accent" id="wiz-submit" hidden>Send Consultation Request</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- CLINICIANS -->
+    <section class="section" id="team" data-section="clinicians">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Meet the clinicians</p>
+          <h2>A team who take the time to listen</h2>
+        </div>
+        <div class="team-grid" id="team-grid"></div>
+      </div>
+    </section>
+
+    <!-- FEES -->
+    <section class="section section-alt" id="fees" data-section="fees">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Transparent fees</p>
+          <h2>Fee guide</h2>
+          <p class="lead" id="fees-note"></p>
+        </div>
+        <div class="fee-grid" id="fee-grid"></div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section" id="reviews" data-section="reviews">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Patient reviews</p>
+          <h2>Kind words from our patients</h2>
+          <p class="rating-line"><span class="stars" aria-hidden="true">★★★★★</span> <strong id="reviews-rating"></strong> <span id="reviews-count"></span></p>
+        </div>
+        <div class="review-grid" id="review-grid"></div>
+        <p class="fine-print center" id="reviews-note"></p>
+      </div>
+    </section>
+
+    <!-- AREAS -->
+    <section class="section section-alt" id="areas" data-section="areas">
+      <div class="container center-block">
+        <div class="section-head">
+          <p class="eyebrow">Areas we serve</p>
+          <h2>Patients from across Lancashire</h2>
+          <p class="lead" id="areas-intro"></p>
+        </div>
+        <ul class="town-list" id="town-list"></ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" data-section="faq">
+      <div class="container narrow">
+        <div class="section-head">
+          <p class="eyebrow">Common questions</p>
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact" data-section="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Visit us</p>
+          <h2 data-brand-name>Clifton Park Dental &amp; Aesthetics</h2>
+          <address id="contact-address"></address>
+          <p id="contact-parking" class="muted"></p>
+          <p id="contact-access" class="muted"></p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" data-phone-link href="tel:01253496008">Call <span data-phone-text>01253 496008</span></a>
+            <a class="btn btn-outline" data-feature="whatsapp" data-whatsapp-link href="https://wa.me/447700900108">WhatsApp us</a>
+            <a class="btn btn-outline" href="#book">Book a Consultation</a>
+          </div>
+        </div>
+        <div class="hours-card">
+          <h3>Opening hours</h3>
+          <dl id="hours-list" class="hours"></dl>
+          <p class="fine-print">Example opening hours.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong data-brand-name>Clifton Park Dental &amp; Aesthetics</strong>
+        <p id="footer-disclaimer"></p>
+      </div>
+      <p id="footer-credit"></p>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE BAR -->
+  <nav class="sticky-bar" id="sticky-bar" data-section="stickyMobileBar" aria-label="Quick actions">
+    <a data-phone-link href="tel:01253496008" class="sticky-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call
+    </a>
+    <a data-whatsapp-link data-feature="whatsapp" href="https://wa.me/447700900108" class="sticky-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg>WhatsApp
+    </a>
+    <a href="#book" class="sticky-item sticky-book">Book</a>
+  </nav>
+
+  <noscript><p style="padding:1rem;text-align:center">Please enable JavaScript for the treatment explorer and booking form, or call 01253 496008.</p></noscript>
+  <script src="site-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

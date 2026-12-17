@@ -1,0 +1,27 @@
+# Clifton Park Dental & Aesthetics (WINJO Digital Template Preview)
+
+> Example private dental and facial aesthetics clinic website template by WINJO Digital. All names, fees, reviews, registration numbers and contact details are placeholder/example data.
+
+## About
+- Type: Private dental and facial aesthetics clinic (example)
+- Location: Lytham St Annes, Lancashire, UK (example address)
+- Phone (Ofcom demo number): 01253 496008
+- WhatsApp (demo number): 07700 900108
+- Focus: gentle dentistry for nervous patients, cosmetic dentistry, implants, general dentistry and hygiene, facial aesthetics
+
+## Treatments
+- Cosmetic: teeth whitening, composite bonding, porcelain veneers, clear aligners
+- Implants & restorative: dental implants, crowns and bridges, dentures, root canal treatment
+- General & hygiene: check-ups, hygiene, white fillings, emergency appointments, children's dentistry
+- Facial aesthetics: anti-wrinkle injections, dermal fillers, skin boosters and peels
+
+## Key pages / sections
+- Home: https://template-dental-clinic.vercel.app/
+- Treatments: https://template-dental-clinic.vercel.app/#treatments
+- Book a consultation: https://template-dental-clinic.vercel.app/#book
+- Fee guide: https://template-dental-clinic.vercel.app/#fees
+- FAQ: https://template-dental-clinic.vercel.app/#faq
+- Contact: https://template-dental-clinic.vercel.app/#contact
+
+## Areas served (example)
+Lytham, St Annes, Ansdell, Fairhaven, Blackpool, Staining, Warton, Freckleton, Kirkham, Wrea Green, Wesham, Preston, Poulton-le-Fylde
